@@ -1,6 +1,5 @@
 <html>
 <body>
-<!--StartFragment--><h2><strong>📕 Team Rule</strong></h2>
 <h3>프로젝트 매니저 <strong>📅</strong></h3>
 <ul>
 <li>매일 데일리 스크럼 진행</li>
