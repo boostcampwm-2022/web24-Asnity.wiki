@@ -1,8 +1,59 @@
-<h1> Home </h1>
-<h1> Development Doc </h1>
-<h1> Planning </h1>
-<h1> 회고 </h1>
-<h1> Ground Rule </h1>
+<h1> 🏠 Home </h1>
+<h1> 🗂 Development Doc </h1>
+  <ul>
+    <li> 기획서 </li>
+    <li> Feature List </li>
+    <li> Figma </li>
+    <li> Architecture </li>
+    <li> Skill Spec </li>
+    <li> API </li>
+    <li> Database ERD </li>
+  </ul>
+<h1> 🗓 Planning </h1>
+  <ul>
+    <li> Backlog </li>
+  </ul>
+<h1> 📚 회고 </h1>
+  <details>
+     <summary> Daily Scrum </summary>
+    <ul>
+      <li> 22-11-07 </li>
+    </ul>
+  </details>
+  <details>
+     <summary> 주차별 회고 </summary>
+    <ul>
+      <li> 1주차 </li>
+      <li> 2주차 </li>
+      <li> 3주차 </li>
+      <li> 4주차 </li>
+      <li> 5주차 </li>
+      <li> 6주차 </li>
+    </ul>
+  </details>
+  <details>
+     <summary> Tech discussion and sharing </summary>
+    <ul>
+      <li> 어떤 기술 선택을 사용할까? </li>
+    </ul>
+  </details>
+  <details>
+     <summary> Meet up with Mentor </summary>
+    <ul>
+      <li> 1주차 </li>
+      <li> 2주차 </li>
+      <li> 3주차 </li>
+      <li> 4주차 </li>
+      <li> 5주차 </li>
+      <li> 6주차 </li>
+    </ul>
+  </details>
+<h1> 🎥 Presentation </h1>
+  <ul>
+    <li> Shared presentation </li>
+    <li> Demo video </li>
+  </ul>
+<h1> 📜 Ground Rule </h1>
   <ul>
     <li> Team Rule </li>
     <li> Coding convention </li>
