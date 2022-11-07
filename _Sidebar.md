@@ -1,5 +1,5 @@
 <h1> Home </h1>
-<h1> Doc </h1>
+<h1> Development Doc </h1>
 <h1> Planning </h1>
 <h1> 회고 </h1>
 <h1> Ground Rule </h1>
