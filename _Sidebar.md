@@ -55,7 +55,7 @@
   </ul>
 <h1> 📜 Ground Rule </h1>
   <ul>
-    <li> Team Rule </li>
+    <li><a href="https://github.com/boostcampwm-2022/web24-Asnity/wiki/Team-Rule"> Team Rule </a></li>
     <li> Coding convention </li>
     <li> Github branch 전략 </li>
     <li> Github contribute convention </li>
