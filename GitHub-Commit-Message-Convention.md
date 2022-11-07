@@ -1,4 +1,3 @@
-# GitHub Commit Message Convention 
 
 - [Angular Commit Message Convention](https://github.com/angular/angular/blob/main/CONTRIBUTING.md#-commit-message-format) / [이전 버전](https://gist.github.com/stephenparish/9941e89d80e2bc58a153)에 기반한다.
 - 한글로 작성한다.
