@@ -8,14 +8,14 @@
     <li> Skill Spec </li>
     <li> API </li>
     <li> Database ERD </li>
-    <li>   
+  
       <details>
        <summary> Tech discussion and sharing </summary>
         <ul>
           <li> 어떤 기술 선택을 사용할까? </li>
         </ul>
       </details>
-   </li>
+
   </ul>
 <h1> 🗓 Planning </h1>
   <ul>
