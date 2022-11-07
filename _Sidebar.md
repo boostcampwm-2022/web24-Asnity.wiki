@@ -57,6 +57,6 @@
   <ul>
     <li><a href="https://github.com/boostcampwm-2022/web24-Asnity/wiki/Team-Rule"> Team Rule </a></li>
     <li><a href="https://github.com/boostcampwm-2022/web24-Asnity/wiki/GitHub-Commit-Message-Convention"> Coding convention </a></li>
-    <li><a href=""> Github branch 전략 </a></li>
+    <li><a href="https://github.com/boostcampwm-2022/web24-Asnity/wiki/GitHub-Branch-%EC%A0%84%EB%9E%B5"> Github branch 전략 </a></li>
     <li> Github contribute convention </li>
   </ul>
