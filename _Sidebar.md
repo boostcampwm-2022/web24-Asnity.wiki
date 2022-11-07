@@ -31,8 +31,8 @@
   <details>
      <summary> 회의록 </summary>
     <ul>
-      <li><a href="https://github.com/boostcampwm-2022/web24-Asnity/wiki/22-10-29"> 22-10-29 </a></li>
-      <li><a href="https://github.com/boostcampwm-2022/web24-Asnity/wiki/22-11-02"> 22-11-02 </a></li>
+      <li><a href="https://github.com/boostcampwm-2022/web24-Asnity/wiki/22.10.29."> 22-10-29 </a></li>
+      <li><a href="https://github.com/boostcampwm-2022/web24-Asnity/wiki/22.11.02."> 22-11-02 </a></li>
       <li> 22-11-05 </li>
       <li> 22-11-07 </li>
       <li> 4 </li>
