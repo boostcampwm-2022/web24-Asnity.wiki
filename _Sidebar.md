@@ -21,23 +21,23 @@
     </ul>
   </details>
   <details>
-     <summary> 주차별 회고 </summary>
-    <ul>
-      <li> 1주차 </li>
-      <li> 2주차 </li>
-      <li> 3주차 </li>
-      <li> 4주차 </li>
-      <li> 5주차 </li>
-      <li> 6주차 </li>
-    </ul>
-  </details>
-  <details>
      <summary> 회의록 </summary>
     <ul>
       <li> 22-10-29 </li>
       <li> 22-11-02 </li>
       <li> 22-11-07 </li>
       <li> 4 </li>
+      <li> 5주차 </li>
+      <li> 6주차 </li>
+    </ul>
+  </details>
+  <details>
+     <summary> 주차별 회고 </summary>
+    <ul>
+      <li> 1주차 </li>
+      <li> 2주차 </li>
+      <li> 3주차 </li>
+      <li> 4주차 </li>
       <li> 5주차 </li>
       <li> 6주차 </li>
     </ul>
