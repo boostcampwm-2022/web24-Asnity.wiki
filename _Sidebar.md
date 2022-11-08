@@ -19,7 +19,7 @@
   </ul>
 <h1> 🗓 Planning </h1>
   <ul>
-    <li> Backlog </li>
+    <li><a href="https://lake-duke-f63.notion.site/25c4c9e46d464ea1a82a68c8399ceaf0?v=deb12a699200494bba5e39db89b743a0"> Backlog </a></li>
   </ul>
 <h1> 📚 Meet up </h1>
   <details>
