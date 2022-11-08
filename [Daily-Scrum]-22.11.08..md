@@ -4,6 +4,45 @@
 -- | --
 참석자 | 권나영, 송민종, 백수만, 이준영
 
+<h1>🍊 어제 한 일</h1>
+<h2>🙆🏻 각자 한 일</h2>
+<ul>
+<li>권나영
+<ul>
+<li>postman workspace 생성</li>
+<li>GitHub wiki sidebar 카테고리</li>
+</ul>
+</li>
+<li>송민종
+<ul>
+<li>git-flow 공부</li>
+<li>mono repo 툴 공부</li>
+</ul>
+</li>
+</ul>
+<h1>🍊 오늘 할 일</h1>
+<h2>👪 다 같이 할 일</h2>
+<ul>
+<li>백로그 다 뽑기</li>
+<li>이번주 스프린트 백로그</li>
+<li>권한</li>
+<li>git-flow 기술 공유</li>
+<li>mono repo 기술 선택, 왜 도입하는지 이유</li>
+</ul>
+
+
+시간 | 할 일
+-- | --
+10:00~ | 스크럼
+  | git-flow 기술 공유
+  | mono repo
+16:00~ | 권한
+  | 저녁식사
+20:30~ | 백로그 완성
+  | 이번주 스프린트 백로그
+
+
+
 
 <h2>🙆🏻 각자 할 일</h2>
 <ul>
