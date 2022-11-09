@@ -5,7 +5,7 @@
     <li> Feature List </li>
     <li> Figma </li>
     <li> Architecture </li>
-    <li> Skill Spec </li>
+    <li><a href="https://github.com/boostcampwm-2022/web24-Asnity/wiki/Skill-Spec">Skill Spec</a></li>
     <li> API </li>
     <li> Database ERD </li>
     <li>
