@@ -26,7 +26,7 @@
      <summary> Daily Scrum </summary>
     <ul>
       <li><a href="https://github.com/boostcampwm-2022/web24-Asnity/wiki/%5BDaily-Scrum%5D-22.11.08."> 22-11-08 </a></li>
-      <li><a href=""> 22-11-09 </a></li>
+      <li><a href="https://github.com/boostcampwm-2022/web24-Asnity/wiki/%5BDaily-Scrum%5D-22.11.09."> 22-11-09 </a></li>
     </ul>
   </details>
   <details>
