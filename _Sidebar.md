@@ -12,7 +12,7 @@
       <details>
        <summary> Tech discussion and sharing </summary>
         <ul>
-          <li> 어떤 기술 선택을 사용할까? </li>
+          <li><a href="https://github.com/boostcampwm-2022/web24-Asnity/wiki/%EC%9D%B8%EC%A6%9D-%EC%9D%B8%EA%B0%80-%EC%A0%84%EB%9E%B5-%EC%A0%95%ED%95%98%EA%B8%B0">인증/인가 전략 정하기</a></li>
         </ul>
       </details>
     </li>
