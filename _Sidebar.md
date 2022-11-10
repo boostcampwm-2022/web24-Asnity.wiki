@@ -7,7 +7,7 @@
     <li><a href="https://github.com/boostcampwm-2022/web24-Asnity/wiki/Architecture">Architecture</a></li>
     <li><a href="https://github.com/boostcampwm-2022/web24-Asnity/wiki/Skill-Spec">Skill Spec</a></li>
     <li> API </li>
-    <li> Database ERD </li>
+    <li><a href="https://github.com/boostcampwm-2022/web24-Asnity/wiki/DB-Diagram"> Database ERD </a></li>
     <li>
       <details>
        <summary> Tech discussion and sharing </summary>
