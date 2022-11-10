@@ -1,7 +1,7 @@
 <h1> 🏠 Home </h1>
 <h1> 🗂 Development Doc </h1>
   <ul>
-    <li> 기획서 </li>
+    <li><a href="https://github.com/boostcampwm-2022/web24-Asnity/wiki/%EA%B8%B0%ED%9A%8D%EC%84%9C"> 기획서 </a></li>
     <li> Feature List </li>
     <li> Figma </li>
     <li><a href="https://github.com/boostcampwm-2022/web24-Asnity/wiki/Architecture">Architecture</a></li>
