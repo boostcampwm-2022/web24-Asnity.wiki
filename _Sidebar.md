@@ -39,7 +39,8 @@
       <li><a href="https://github.com/boostcampwm-2022/web24-Asnity/wiki/22.11.07."> 22-11-07 </a></li>
       <li><a href="https://github.com/boostcampwm-2022/web24-Asnity/wiki/22.11.08."> 22-11-08 </a></li>
       <li><a href="https://github.com/boostcampwm-2022/web24-Asnity/wiki/22.11.09."> 22-11-09 </a></li>
-      <li><a href=""> 22-11-10 </a></li>
+      <li><a href="https://github.com/boostcampwm-2022/web24-Asnity/wiki/22.11.10."> 22-11-10 </a></li>
+      <li><a href=""> 22-11-11 </a></li>
       <li> 5주차 </li>
       <li> 6주차 </li>
     </ul>
