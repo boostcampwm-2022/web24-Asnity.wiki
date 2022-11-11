@@ -37,12 +37,12 @@
 - 프론트엔드
     - React
     - Zustand
-    - @tanstack/react-query
-    - tailwind
+    - Tanstack-query
+    - Tailwind
     - GitHub Action
 - 테스트
     - Jest
-    - Testing Library/react
+    - Testing Library=
 - ETC
     - MSW
     - ESLint
@@ -52,6 +52,7 @@
     - Babel
     - Socket.io
 - 배포
-    - AWS
-    - AWS S3(할수도 안할수도)
-    - PM2
+    - AWS S3
+    - Cloudfront
+
+![image](https://user-images.githubusercontent.com/79135734/201241974-64de8370-9061-40ce-a44a-63969b3ae80f.png)
