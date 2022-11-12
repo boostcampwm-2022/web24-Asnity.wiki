@@ -51,7 +51,7 @@ const EVENT_TYPE_KO = {
 
 # import문
 
-- custom
+- import문의 순서는 custom eslint rule에 따른다.
 
 # export문
 
