@@ -20,6 +20,14 @@
 <h1> 🗓 Planning </h1>
   <ul>
     <li><a href="https://lake-duke-f63.notion.site/25c4c9e46d464ea1a82a68c8399ceaf0?v=ea1b4f77e71f4d17b2be0ebdc9c03702"> Backlog </a></li>
+  <li>
+    <details>
+      <summary> 주간 스프린트 </summary>
+      <ul>
+        <li><a href="/"></a></li>
+      </ul>
+    </details>
+  </li>
   </ul>
 <h1> 📚 Meet up </h1>
   <details>
