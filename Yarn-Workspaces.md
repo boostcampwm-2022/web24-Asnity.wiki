@@ -123,15 +123,15 @@ yarn install
 
 ### Reference
 
-[[Yarn Workspaces](https://classic.yarnpkg.com/lang/en/docs/workspaces/)](https://classic.yarnpkg.com/lang/en/docs/workspaces/)
+[Yarn Workspaces](https://classic.yarnpkg.com/lang/en/docs/workspaces/)
 
-[[Yarn CLI](https://classic.yarnpkg.com/lang/en/docs/cli/workspace/)](https://classic.yarnpkg.com/lang/en/docs/cli/workspace/)
+[Yarn CLI](https://classic.yarnpkg.com/lang/en/docs/cli/workspace/)
 
-[[Nest + React 모노레포 참고 레포](https://www.testbank.ai/42b54c4b-2aa7-4bc7-b29b-b7219c700f22)](https://www.testbank.ai/42b54c4b-2aa7-4bc7-b29b-b7219c700f22)
+[Nest + React 모노레포 참고 레포](https://www.testbank.ai/42b54c4b-2aa7-4bc7-b29b-b7219c700f22)
 
-[[NaverD2](https://d2.naver.com/helloworld/7553804)](https://d2.naver.com/helloworld/7553804)
+[NaverD2](https://d2.naver.com/helloworld/7553804)
 
-[[https://medium.com/teamo2/yarn-berry-굳이-도입해야-할까-d6221b9beca6](https://medium.com/teamo2/yarn-berry-%EA%B5%B3%EC%9D%B4-%EB%8F%84%EC%9E%85%ED%95%B4%EC%95%BC-%ED%95%A0%EA%B9%8C-d6221b9beca6)](https://medium.com/teamo2/yarn-berry-%EA%B5%B3%EC%9D%B4-%EB%8F%84%EC%9E%85%ED%95%B4%EC%95%BC-%ED%95%A0%EA%B9%8C-d6221b9beca6)
+[https://medium.com/teamo2/yarn-berry-굳이-도입해야-할까-d6221b9beca6](https://medium.com/teamo2/yarn-berry-%EA%B5%B3%EC%9D%B4-%EB%8F%84%EC%9E%85%ED%95%B4%EC%95%BC-%ED%95%A0%EA%B9%8C-d6221b9beca6)
 
 [https://www.testbank.ai/42b54c4b-2aa7-4bc7-b29b-b7219c700f22](https://www.testbank.ai/42b54c4b-2aa7-4bc7-b29b-b7219c700f22)
 
