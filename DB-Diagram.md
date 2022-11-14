@@ -1,1 +1,1 @@
-![image](https://user-images.githubusercontent.com/34162358/201092789-eeb82f39-4368-48ca-ad51-f8d9107bf4b3.png)
+![ASNITY_MongoDB_Diagram](https://user-images.githubusercontent.com/72093196/201705786-e255a9a2-95a6-46f1-8529-70d527d16b73.jpeg)
