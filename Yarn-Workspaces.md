@@ -104,7 +104,7 @@ yarn workspace client start
 yarn workspace client run start
 ```
 
-yarn 명령어 자체는 [[공식문서](https://classic.yarnpkg.com/lang/en/docs/cli/workspace/)](https://classic.yarnpkg.com/lang/en/docs/cli/workspace/) 오른쪽에 링크가 잘 정리되어 있으니 참고하자. 자주 사용하는 명령어만 정리해보면 다음과 같다.
+yarn 명령어 자체는 [공식문서](https://classic.yarnpkg.com/lang/en/docs/cli/workspace/) 오른쪽에 링크가 잘 정리되어 있으니 참고하자. 자주 사용하는 명령어만 정리해보면 다음과 같다.
 
 ```tsx
 // 패키지를 dependencies로 설치한다.
