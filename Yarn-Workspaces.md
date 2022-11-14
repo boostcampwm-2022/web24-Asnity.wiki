@@ -27,7 +27,7 @@ package.json에 다음을 적어준다. client, server, common이라는 세 개�
 ```tsx
 {
   ...
-	"private": true,
+  "private": true,
   "workspaces": {
     "packages": ["client", "server", "common"],
   }
@@ -54,8 +54,8 @@ yarn init -y
 // common/utils/index.js
 
 const commonFn = () => {
-	console.log('TEST');
-	return 'TEST';
+  console.log('TEST');
+  return 'TEST';
 }
 
 export default commonFn;
@@ -67,10 +67,10 @@ export default commonFn;
 // client/package.json
 
 {
-	...
-	dependencies: {
-		"common": "1.0.0"
-	}
+  ...
+  dependencies: {
+    "common": "1.0.0"
+  }
 }
 ```
 
