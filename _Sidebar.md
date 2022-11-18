@@ -70,7 +70,7 @@
      <summary> 주차별 회고 </summary>
     <ul>
       <li><a href="https://github.com/boostcampwm-2022/web24-Asnity/wiki/1%EC%A3%BC%EC%B0%A8-%ED%9A%8C%EA%B3%A0"> 1주차 </a></li>
-      <li> 2주차 </li>
+      <li><a href="https://github.com/boostcampwm-2022/web24-Asnity/wiki/2%EC%A3%BC%EC%B0%A8-%ED%9A%8C%EA%B3%A0"> 2주차 </a></li>
       <li> 3주차 </li>
       <li> 4주차 </li>
       <li> 5주차 </li>
