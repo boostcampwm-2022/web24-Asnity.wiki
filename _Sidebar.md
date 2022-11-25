@@ -94,7 +94,19 @@
   </details>
 <h1> 🎥 Presentation </h1>
   <ul>
-    <li> Shared presentation </li>
+    <li> 
+     <details>
+       <summary> Shared presentation. </summary>
+        <ul>
+         <li><a href="https://github.com/boostcampwm-2022/web24-Asnity/wiki/22.10.29."> 22-10-29 </a></li>
+         <li><a href="https://grand-beanie-e57.notion.site/2022-11-18-Team-ASMI-ddfcfbcfec014ac9af5b2b9554f476eb"> 2주차 </a></li>
+         <li><a href="https://grand-beanie-e57.notion.site/2022-11-25-Team-ASMI-6d0dbc07c12a43e69fb743782a08628a"> 3주차 </a></li>
+         <li><a href=""> 4주차 </a></li>
+         <li> 5주차 </li>
+         <li> 6주차 </li>
+    </ul>
+  </details>
+   </li>
     <li> Demo video </li>
   </ul>
 <h1> 📜 Ground Rule </h1>
