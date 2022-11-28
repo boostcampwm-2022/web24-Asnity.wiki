@@ -45,14 +45,15 @@
       <li><a href="https://github.com/boostcampwm-2022/web24-Asnity/wiki/%5BDaily-Scrum%5D-22.11.11."> 22-11-11 </a></li>
       <li><a href="https://github.com/boostcampwm-2022/web24-Asnity/wiki/%5BDaily-Scrum%5D-22.11.14."> 22-11-14 </a></li>
       <li><a href="https://github.com/boostcampwm-2022/web24-Asnity/wiki/%5BDaily-Scrum%5D-22.11.15."> 22-11-15 </a></li>
-<li><a href="https://github.com/boostcampwm-2022/web24-Asnity/wiki/%5BDaily-Scrum%5D-22.11.16."> 22-11-16 </a></li>
+      <li><a href="https://github.com/boostcampwm-2022/web24-Asnity/wiki/%5BDaily-Scrum%5D-22.11.16."> 22-11-16 </a></li>
+      <li><a href="https://github.com/boostcampwm-2022/web24-Asnity/wiki/%5BDaily-Scrum%5D-22.11.17."> 22-11-17 </a></li>
+      <li><a href="https://github.com/boostcampwm-2022/web24-Asnity/wiki/%5BDaily-Scrum%5D-22.11.18."> 22-11-18 </a></li>
+      <li><a href="https://github.com/boostcampwm-2022/web24-Asnity/wiki/%5BDaily-Scrum%5D-22.11.21."> 22-11-21 </a></li>
+      <li><a href="https://github.com/boostcampwm-2022/web24-Asnity/wiki/%5BDaily-Scrum%5D-22.11.22."> 22-11-22 </a></li>
+      <li><a href="https://github.com/boostcampwm-2022/web24-Asnity/wiki/%5BDaily-Scrum%5D-22.11.23."> 22-11-23 </a></li>
+      <li><a href="https://github.com/boostcampwm-2022/web24-Asnity/wiki/%5BDaily-Scrum%5D-22.11.24."> 22-11-24 </a></li>
+      <li><a href="https://github.com/boostcampwm-2022/web24-Asnity/wiki/%5BDaily-Scrum%5D-22.11.28."> 22-11-28 </a></li>
 
-<li><a href="https://github.com/boostcampwm-2022/web24-Asnity/wiki/%5BDaily-Scrum%5D-22.11.17."> 22-11-17 </a></li>
-<li><a href="https://github.com/boostcampwm-2022/web24-Asnity/wiki/%5BDaily-Scrum%5D-22.11.18."> 22-11-18 </a></li>
-<li><a href="https://github.com/boostcampwm-2022/web24-Asnity/wiki/%5BDaily-Scrum%5D-22.11.21."> 22-11-21 </a></li>
-<li><a href="https://github.com/boostcampwm-2022/web24-Asnity/wiki/%5BDaily-Scrum%5D-22.11.22."> 22-11-22 </a></li>
-<li><a href="https://github.com/boostcampwm-2022/web24-Asnity/wiki/%5BDaily-Scrum%5D-22.11.23."> 22-11-23 </a></li>
-<li><a href="https://github.com/boostcampwm-2022/web24-Asnity/wiki/%5BDaily-Scrum%5D-22.11.24."> 22-11-24 </a></li>
     </ul>
 
   </details>
