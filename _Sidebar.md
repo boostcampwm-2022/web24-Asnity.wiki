@@ -53,9 +53,7 @@
       <li><a href="https://github.com/boostcampwm-2022/web24-Asnity/wiki/%5BDaily-Scrum%5D-22.11.23."> 22-11-23 </a></li>
       <li><a href="https://github.com/boostcampwm-2022/web24-Asnity/wiki/%5BDaily-Scrum%5D-22.11.24."> 22-11-24 </a></li>
       <li><a href="https://github.com/boostcampwm-2022/web24-Asnity/wiki/%5BDaily-Scrum%5D-22.11.28."> 22-11-28 </a></li>
-
     </ul>
-
   </details>
   <details>
      <summary> 회의록 </summary>
