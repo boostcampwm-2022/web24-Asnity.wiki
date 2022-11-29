@@ -4,13 +4,60 @@
 -- | --
 참석자 | 권나영, 송민종, 백수만, 이준영
 
-# 🍊 어제 한 일
 
-## 👪 다 같이 한 일
+<h1>🍊 어제 한 일</h1>
+<h2>👪 다 같이 한 일</h2>
+<ul>
+<li>데모 시나리오 작성</li>
+<li>주간 스프린트 계획 작성</li>
+<li>채널 관련 논의</li>
+</ul>
+<h2>🙆🏻 각자 한 일</h2>
+<ul>
+<li>권나영
+<ul>
+<li>커뮤니티 입장 시 사용자 public 채널에 추가되도록 수정</li>
+<li>소켓 이벤트 구현</li>
+<li>MongoDB server test 찍먹, Socket test 찍먹</li>
+</ul>
+</li>
+<li>백수만
+<ul>
+<li>채널 초대 API 작성</li>
+<li>채널 lastRead API 작성</li>
+<li>NestJS 소켓 학습</li>
+<li>REST API 공부</li>
+</ul>
+</li>
+<li>송민종
+<ul>
+<li>공통 모달</li>
+<li>커뮤니티 초대</li>
+</ul>
+</li>
+<li>이준영
+<ul>
+<li>채팅 메시지</li>
+<li>intersection observer 공부</li>
+</ul>
+</li>
+</ul>
 
-- 데모 시나리오 작성
-- 주간 스프린트 계획 작성
-- 채널 관련 논의
+
+<h1>🍊 오늘 할 일</h1>
+<h2>👪 다 같이 할 일</h2>
+<ul>
+<li>[x]  REST API naming 검토</li>
+<li>[ ]  배포 버전 오류 확인</li>
+</ul>
+
+
+시간 | 할 일
+-- | --
+10:30~ | 스크럼
+  | Rest API naming 검토
+12:00~ | 점심
+
 
 <h2>🙆🏻 각자 할 일</h2>
 <ul>
