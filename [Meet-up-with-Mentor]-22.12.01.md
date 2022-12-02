@@ -92,7 +92,7 @@ mysql → oracle 여기서 두개 쿼리가 동일한 역할인지를 전부 검
         - 로직을 위한 DB 접근 : 1회
         - 에러처리를 위한 DB 접근 : 2회
 
-[[백엔드 에러처리 어디까지?? (1)](https://www.notion.so/1-258ae6ef8db04dd4a5d28e615ee2cc5e)](https://www.notion.so/1-258ae6ef8db04dd4a5d28e615ee2cc5e)
+[[백엔드 에러처리 어디까지?? (1)](https://www.notion.so/1-258ae6ef8db04dd4a5d28e615ee2cc5e)
 
 ## [민종] 생성, 수정, 삭제 시 해당 데이터를 전달받아야하는가?
 
