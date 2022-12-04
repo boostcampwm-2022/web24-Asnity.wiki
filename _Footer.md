@@ -1,5 +1,5 @@
 [home ➡️](https://github.com/boostcampwm-2022/web24-Asnity/wiki)
- <img src="https://img.shields.io/badge/Docker-20.10.21-555?logo=docker">  <img src="https://img.shields.io/badge/NGINX-1.14.0-555?logo=nginx"> <img src="https://img.shields.io/badge/MongoDB-4.4.17-555?logo=mongodb">
+ <img src="https://img.shields.io/badge/Docker-20.10.21-2496ED?logo=docker">  <img src="https://img.shields.io/badge/NGINX-1.14.0-009639?logo=nginx"> <img src="https://img.shields.io/badge/MongoDB-4.4.17-47A248?logo=mongodb">
 <br />
 
 
