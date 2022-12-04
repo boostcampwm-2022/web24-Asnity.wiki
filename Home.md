@@ -1,7 +1,6 @@
 Welcome to the web24-Asnity wiki!
 
 <img src="https://img.shields.io/badge/Node.js-16.17.0-339933?logo=node.js"> <img src="https://img.shields.io/badge/TypeScript-4.7.4-3178C6?logo=typescript"> <img src="https://img.shields.io/badge/Jest-29.3.1-C21325?logo=jest">  
-
 <br />
 <img src="https://img.shields.io/badge/Docker-20.10.21-2496ED?logo=docker"> <img src="https://img.shields.io/badge/NGINX-1.14.0-009639?logo=nginx">
 
