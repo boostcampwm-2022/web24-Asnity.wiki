@@ -52,8 +52,6 @@
     - Webpack
     - Babel
     - Socket.io
-- 배포
-    - AWS S3
  
  
 ![stacxk](https://user-images.githubusercontent.com/79135734/206749969-f939a297-dae2-416e-a682-6ab8b9227e8b.PNG)
