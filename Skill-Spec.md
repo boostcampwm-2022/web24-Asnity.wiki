@@ -12,10 +12,6 @@
     - NestJS
 - 테스트
     - Jest
-- ETC
-    - ESLint
-    - Prettier
-    - postman
 - DB
     - mongoDB
 - ORM
@@ -26,7 +22,12 @@
     - Yarn workspace
 - 배포
     - AWS
-    - PM2
+    - Docker
+    - Docker compose
+- ETC
+    - ESLint
+    - Prettier
+    - postman
 
 # 프론트엔드
 
@@ -42,7 +43,7 @@
     - GitHub Action
 - 테스트
     - Jest
-    - Testing Library=
+    - Testing Library
 - ETC
     - MSW
     - ESLint
@@ -53,6 +54,6 @@
     - Socket.io
 - 배포
     - AWS S3
-    - Cloudfront
-
-![image](https://user-images.githubusercontent.com/79135734/201241974-64de8370-9061-40ce-a44a-63969b3ae80f.png)
+ 
+ 
+![stacxk](https://user-images.githubusercontent.com/79135734/206749969-f939a297-dae2-416e-a682-6ab8b9227e8b.PNG)
