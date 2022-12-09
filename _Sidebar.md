@@ -84,7 +84,7 @@
       <li><a href="https://github.com/boostcampwm-2022/web24-Asnity/wiki/2%EC%A3%BC%EC%B0%A8-%ED%9A%8C%EA%B3%A0"> 2주차 </a></li>
       <li><a href="https://github.com/boostcampwm-2022/web24-Asnity/wiki/3%EC%A3%BC%EC%B0%A8-%ED%9A%8C%EA%B3%A0"> 3주차 </a></li>
       <li><a href="https://github.com/boostcampwm-2022/web24-Asnity/wiki/4%EC%A3%BC%EC%B0%A8-%ED%9A%8C%EA%B3%A0"> 4주차 </a></li>
-      <li> 5주차 </li>
+      <li><a href="https://github.com/boostcampwm-2022/web24-Asnity/wiki/5%EC%A3%BC%EC%B0%A8-%ED%9A%8C%EA%B3%A0"> 5주차 </a></li>
       <li> 6주차 </li>
     </ul>
   </details>
