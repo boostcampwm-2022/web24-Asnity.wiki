@@ -61,6 +61,7 @@
       <li><a href="https://github.com/boostcampwm-2022/web24-Asnity/wiki/%5BDaily-Scrum%5D-22.12.07."> 22-12-07 </a></li>
       <li><a href="https://github.com/boostcampwm-2022/web24-Asnity/wiki/%5BDaily-Scrum%5D-22.12.08."> 22-12-08 </a></li>
        <li><a href="https://github.com/boostcampwm-2022/web24-Asnity/wiki/%5BDaily-Scrum%5D-22.12.12."> 22-12-12</a></li>
+       <li><a href="https://github.com/boostcampwm-2022/web24-Asnity/wiki/%5BDaily-Scrum%5D-22.12.13."> 22-12-13</a></li>
     </ul>
   </details>
   <details>
