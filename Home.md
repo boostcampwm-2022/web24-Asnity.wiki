@@ -42,7 +42,7 @@ Zustand | 송민종
     <li>Silent Refresh, 새로고침시 로그인 유지하기</li>
     <li>모달을 관리하는 상태를 최소화하기</li>
     <li>채팅 Send, Receive시 스크롤바 위치 조절해주기</li>
-    <li>[Socket.IO](http://socket.io/) Emit Callback을 통한 채팅 전송 상태 관리</li>
+    <li>Emit Callback(Acknowledgements)을 통한 채팅 전송 상태 관리</li>
     <li>안 읽은 채팅을 위한 채널 방문 기록을 언제 해야할까?</li>
     <li>Socket 명세 변경에 유연하게 대응하려면?</li>
     <li>현재 클라이언트의 채팅 상태 저장 방식의 문제점과 개선할 방법</li>
