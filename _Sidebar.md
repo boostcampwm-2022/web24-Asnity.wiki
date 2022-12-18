@@ -94,8 +94,6 @@
       <li> <a href="https://github.com/boostcampwm-2022/web24-Asnity/wiki/%5BMeet-up-with-Mentor%5D-22.11.16">2주차</a> </li>
       <li> <a href="https://github.com/boostcampwm-2022/web24-Asnity/wiki/%5BMeet-up-with-Mentor%5D-22.11.24"> 3주차</a> </li>
       <li><a href="https://github.com/boostcampwm-2022/web24-Asnity/wiki/%5BMeet-up-with-Mentor%5D-22.12.01"> 4주차 </a></li>
-      <li> 5주차 </li>
-      <li> 6주차 </li>
     </ul>
   </details>
 <h1> 🎥 Presentation </h1>
