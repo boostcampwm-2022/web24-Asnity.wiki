@@ -5,15 +5,15 @@
     <li><a href="https://www.figma.com/file/rMLRLD7pVWItjgqOIq5tga/Asnity?node-id=0%3A1"> Figma </a></li>
     <li><a href="https://github.com/boostcampwm-2022/web24-Asnity/wiki/Architecture">Architecture</a></li>
     <li><a href="https://github.com/boostcampwm-2022/web24-Asnity/wiki/Skill-Spec">Skill Spec</a></li>
-    <li> API </li>
+    <li><a href="https://grand-beanie-e57.notion.site/API-9a8a4173b7cc432f997e16ad5c3521f8">API</a> </li>
     <li><a href="https://github.com/boostcampwm-2022/web24-Asnity/wiki/DB-Diagram"> Database ERD </a></li>
     <li>
       <details>
        <summary> Tech discussion and sharing </summary>
         <ul>
-          <li><a href="https://github.com/boostcampwm-2022/web24-Asnity/wiki/%EC%9D%B8%EC%A6%9D-%EC%9D%B8%EA%B0%80-%EC%A0%84%EB%9E%B5-%EC%A0%95%ED%95%98%EA%B8%B0">인증/인가 전략 정하기</a></li>
-          <li><a href="https://github.com/boostcampwm-2022/web24-Asnity/wiki/%EB%AA%A8%EB%93%A0-%EA%B2%83%EC%97%90%EB%8A%94-%EB%8B%A4-%EC%9D%B4%EC%9C%A0%EA%B0%80-%EC%9E%88%EC%96%B4%EC%95%BC%EC%A7%80..-%ED%8A%B9%ED%9E%88-DB"> 모든 것에는 다 이유가 있어야지.. 특히 DB </a></li>
-          <li><a href="https://github.com/boostcampwm-2022/web24-Asnity/wiki/Yarn-Workspaces"> Yarn workspaces </a></li>
+          <li><a href="https://grand-beanie-e57.notion.site/Series-3a8b1b09d4884e23be38f1dcff3f0e05">모든 것엔 다 이유가 있어야지 Series.</a></li>
+          <li><a href="https://grand-beanie-e57.notion.site/ecc5ac6aba994a34b6afe4534fc0a8b9">고민한 사항</a></li>
+          <li><a href="https://grand-beanie-e57.notion.site/efaaed5a02d14194a126e47113337acf?v=12b4e0f4968246b2b42cebe42905e912"> 기술 공유 </a></li>
         </ul>
       </details>
     </li>
