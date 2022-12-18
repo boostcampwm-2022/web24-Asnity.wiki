@@ -2,7 +2,6 @@
 <h1> 🗂 Development Doc </h1>
   <ul>
     <li><a href="https://github.com/boostcampwm-2022/web24-Asnity/wiki/%EA%B8%B0%ED%9A%8D%EC%84%9C"> 기획서 </a></li>
-    <li> Feature List </li>
     <li><a href="https://www.figma.com/file/rMLRLD7pVWItjgqOIq5tga/Asnity?node-id=0%3A1"> Figma </a></li>
     <li><a href="https://github.com/boostcampwm-2022/web24-Asnity/wiki/Architecture">Architecture</a></li>
     <li><a href="https://github.com/boostcampwm-2022/web24-Asnity/wiki/Skill-Spec">Skill Spec</a></li>
