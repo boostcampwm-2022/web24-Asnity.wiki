@@ -20,7 +20,7 @@
   </ul>
 <h1> 🗓 Planning </h1>
   <ul>
-    <li><a href="https://lake-duke-f63.notion.site/25c4c9e46d464ea1a82a68c8399ceaf0?v=ea1b4f77e71f4d17b2be0ebdc9c03702"> Backlog </a></li>
+    <li><a href="https://grand-beanie-e57.notion.site/a37995c602a64522984e2a52997da07a?v=d64db47617234a41aaf5d3f79fbdab9e"> Backlog </a></li>
   <li>
     <details>
       <summary> 주간 스프린트 계획 </summary>
